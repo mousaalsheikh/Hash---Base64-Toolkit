@@ -1,0 +1,19 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <rect x="48" y="48" width="416" height="416" rx="96" fill="url(#panel)" stroke="rgba(255,255,255,0.12)"/>
+  <path d="M256 84L384 130V236C384 322.04 330.08 399.08 256 427C181.92 399.08 128 322.04 128 236V130L256 84Z" fill="#F59E0B"/>
+  <path d="M256 132L336 160.75V232.9C336 286.72 304.46 337.35 256 359.7C207.54 337.35 176 286.72 176 232.9V160.75L256 132Z" fill="#0F172A"/>
+  <path d="M211 251L240 280L303 217" stroke="#F8FAFC" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M118 392H394" stroke="#FCD34D" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <path d="M148 428H364" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" opacity="0.75"/>
+  <defs>
+    <linearGradient id="bg" x1="48" y1="24" x2="438" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="86" y1="62" x2="422" y2="446" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172033"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+</svg>

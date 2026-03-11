@@ -1,0 +1,86 @@
+{
+  "name": "hash-base64-toolkit",
+  "displayName": "Hash & Base64 Toolkit",
+  "description": "Generate hashes and Base64 encodings from text inside VS Code.",
+  "version": "0.0.1",
+  "publisher": "kenzi-ai",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:hashBase64Toolkit.open",
+    "onCommand:hashBase64Toolkit.focus",
+    "onCommand:hashBase64Toolkit.hashSelection",
+    "onView:hashBase64Toolkit.sidebarView"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "hashBase64Toolkit.open",
+        "title": "Hash & Base64 Toolkit: Open"
+      },
+      {
+        "command": "hashBase64Toolkit.focus",
+        "title": "Hash & Base64 Toolkit: Focus Sidebar"
+      },
+      {
+        "command": "hashBase64Toolkit.hashSelection",
+        "title": "Hash & Base64 Toolkit: Hash Selection"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "hashBase64Toolkit",
+          "title": "Hash Toolkit",
+          "icon": "media/sidebar-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "hashBase64Toolkit": [
+        {
+          "type": "webview",
+          "id": "hashBase64Toolkit.sidebarView",
+          "name": "Hash & Base64 Toolkit"
+        }
+      ]
+    },
+    "menus": {
+      "editor/title": [
+        {
+          "command": "hashBase64Toolkit.hashSelection",
+          "when": "editorTextFocus",
+          "group": "navigation"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "hashBase64Toolkit.open",
+          "when": "view == hashBase64Toolkit.sidebarView",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "npm run check",
+    "check": "node --check extension.js",
+    "package": "npx @vscode/vsce package"
+  },
+  "keywords": [
+    "hash",
+    "md5",
+    "sha",
+    "base64",
+    "encryption",
+    "encoding"
+  ],
+  "license": "MIT"
+}
